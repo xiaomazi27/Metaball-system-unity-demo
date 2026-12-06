@@ -1,0 +1,19 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# 包缓存
+/Packages/com.unity.package-manager-cache/
+
+# User settings
+/[Uu]ser[Ss]ettings/
+
+# 其他
+.vs/
+*.csproj
+*.sln
